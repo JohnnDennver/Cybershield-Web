@@ -26,7 +26,7 @@ A responsive single-page research and game showcase built with React and Vite. I
 - Confirm exact controls and upgrade mechanics against the playable game build.
 - Add contact details only if verified and approved.
 
-The site does not implement accounts, a database, or server-side document management.
+Comments are served by `api/comments.js` and stored in a private Vercel Blob store. To enable cross-device comments, create a private Blob store from the Vercel project’s **Storage** tab and connect it to the project for Production (and Preview if needed). Vercel then supplies the `BLOB_READ_WRITE_TOKEN` to the serverless function. The local Vite preview does not run Vercel API routes, so comment sharing works on the deployed Vercel site.
 
 
 
