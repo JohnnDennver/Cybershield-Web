@@ -35,3 +35,7 @@ The site does not implement accounts, a database, or server-side document manage
 The Download section links to the CyberShield v1.0.0 Windows installer hosted as a GitHub Release asset (`CyberShield_Setup.exe`, about 547 MiB). The installer is linked directly so the website deployment does not need to include a second 573 MB binary. The same section links to the game source repository.
 
 
+
+## Deploy to GitHub Pages
+
+This repository includes a GitHub Actions workflow that builds the Vite site and deploys `dist/` whenever changes are pushed to `main`. In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. The workflow checks out Git LFS assets so the gameplay video is included in the built site.
